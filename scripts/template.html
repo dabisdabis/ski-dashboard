@@ -20,18 +20,18 @@ td{padding:7px 8px;border-bottom:1px solid #1e293b;vertical-align:middle}tr:hove
 .pko{background:#1e293b;color:#e2e8f0;border:1px solid #64748b}
 .crow{display:flex;align-items:center;gap:2px;white-space:nowrap}.crow+.crow{margin-top:4px}
 .clbl{display:inline-block;width:22px;color:#94a3b8;font-size:11px;font-weight:600}
-.small{color:#94a3b8;font-size:11px}
-a{color:#7dd3fc;text-decoration:none}a.n{font-weight:700;color:#fff}a.n:hover{color:#7dd3fc;text-decoration:underline}
+.small{color:#94a3b8;font-size:11px;white-space:nowrap}
+a{color:#7dd3fc;text-decoration:none}a:hover{text-decoration:underline}a.n{font-weight:700;color:#fff}a.n:hover{color:#7dd3fc}
 .foot{padding:0 24px 24px;color:#94a3b8;font-size:12px;line-height:1.6}
 </style></head><body>
 <header><h1>⛷️ SuperSkiCard – areály z Prahy 9 (Domanovická 2479)</h1>
-<div class="sub">Stav k __DATE__ · název areálu otevře mapu sjezdovek v novém okně (🗺️ interaktivní, 🖼️ statická mapa ze snow.cz) · zdroje: superskicard.com, snow.cz, OSRM/OpenStreetMap</div></header>
+<div class="sub">Stav k __DATE__ · název areálu otevře mapu sjezdovek (🗺️ interaktivní, 🖼️ statická) · vzdálenost otevře trasu v Google Maps · zdroje: superskicard.com, snow.cz, OSRM/OpenStreetMap</div></header>
 <div class="bar"><input id="q" placeholder="Hledat areál…"><select id="s">
 <option value="mins">Řadit: čas jízdy</option><option value="open_km">Řadit: km v provozu</option><option value="snow">Řadit: výška sněhu</option><option value="total">Řadit: délka sjezdovek</option><option value="no">Řadit: pořadí v SSC</option></select>
 <label><input type="checkbox" id="op"> jen otevřené</label> <label><input type="checkbox" id="mx"> max 5 h jízdy</label></div>
 <div class="kpi" id="kpi"></div>
-<div class="wrap"><table><thead><tr><th>#</th><th>Areál</th><th>Web</th><th class="num">Sjezdovky km</th><th>Podle barev (km / #)</th><th></th><th>V provozu</th><th class="num">Sníh</th><th class="num">Vleky v provozu</th><th class="num">Vzdál.</th><th class="num">Čas</th><th>Odkazy</th></tr></thead><tbody id="t"></tbody></table></div>
-<div class="foot">Poznámky: <b>počty sjezdovek (#)</b> podle barev jsou ze seznamů tratí na superskicard.com (modrá = easy, červená = medium, černá = difficult; u některých areálů seznam není úplný nebo chybí → „n/a“). <b>Km podle barev (km)</b> jsou dopočtené ze snow.cz (podíl barev × celkové km). <b>V provozu</b> = otevřené km / celkové km podle snow.cz; označení „SSC“ znamená odhad ze seznamu tratí SSC (jen tratě s uvedenou délkou, takže je spíš podhodnocený); u areálů bez údaje je jen počet otevřených sjezdovek podle SSC. <b>Sníh</b> = výška na horním konci (vyšší z hodnot SSC a snow.cz), 0 = bez údaje/zavřeno. Čas a vzdálenost bez provozu, do centra obce areálu. Seznam v SSC má 30 položek. Regiony 6c, 12, 21, 23 nemají v snow.cz hlášení sněhu a provozu, proto jsou údaje o provozu jen ze SSC. Schneebären = Kreischberg, Lachtal, Frauenalpe, Grebenzen (odhad složení).</div>
+<div class="wrap"><table><thead><tr><th>#</th><th>Areál</th><th>Web</th><th class="num">Sjezdovky km</th><th>Podle barev (km / #)</th><th></th><th>V provozu</th><th class="num">Sníh</th><th class="num">Vleky v provozu</th><th class="num">Vzdál.</th><th class="num">Čas</th><th>Kamery & Počasí</th><th>Odkazy</th></tr></thead><tbody id="t"></tbody></table></div>
+<div class="foot">Poznámky: <b>počty sjezdovek (#)</b> podle barev jsou ze seznamů tratí na superskicard.com (modrá = easy, červená = medium, černá = difficult; u některých areálů seznam není úplný nebo chybí → „n/a“). <b>Km podle barev (km)</b> jsou dopočtené ze snow.cz (podíl barev × celkové km). <b>V provozu</b> = otevřené km / celkové km podle snow.cz; označení „SSC“ znamená odhad ze seznamu tratí SSC (jen tratě s uvedenou délkou, takže je spíš podhodnocený); u areálů bez údaje je jen počet otevřených sjezdovek podle SSC. <b>Sníh</b> = výška na horním konci (vyšší z hodnot SSC a snow.cz), 0 = bez údaje/zavřeno. Kliknutím na <b>Vzdál.</b> se otevře trasa autem z Domanovické 2479 v Google Maps. Seznam v SSC má 30 položek. Regiony 6c, 12, 21, 23 nemají v snow.cz hlášení sněhu a provozu, proto jsou údaje o provozu jen ze SSC. Schneebären = Kreischberg, Lachtal, Frauenalpe, Grebenzen (odhad složení).</div>
 <script>
 const D=__DATA__;
 const f=m=>Math.floor(m/60)+" h "+String(m%60).padStart(2,"0");
@@ -51,7 +51,8 @@ function render(){
  <td>${d.open_km!=null?`<b>${d.open_km}</b> / ${e(d.open_total)} km <b>${pc??""}${pc!=null?" %":""}</b>${d.open_src&&d.open_src!="snow.cz"?` <span class="small">${d.open_src}</span>`:""}<div class="prog"><div class="g" style="width:${pc||0}%"></div></div><span class="small">SSC: ${d.slopes_open} sjezdovek</span>`:`<span class="small">km n/a · SSC: ${d.slopes_open} sjezdovek</span>`}</td>
  <td class="num">${d.snow?d.snow+" cm":"–"}</td>
  <td class="num">${d.lifts_open}${d.lifts_total?" / "+d.lifts_total:""}</td>
- <td class="num">${d.dist} km</td><td class="num">${f(d.mins)}</td>
+ <td class="num"><a href="${d.gmaps}" target="_blank" rel="noopener" title="Trasa z Domanovické 2479 v Google Maps">📍 ${d.dist} km</a></td><td class="num">${f(d.mins)}</td>
+ <td class="small"><a href="${d.webcam}" target="_blank" rel="noopener" title="Webkamery">📷 kamery</a> · <a href="${d.weather}" target="_blank" rel="noopener" title="Předpověď počasí">⛅ počasí</a></td>
  <td class="small"><a href="${d.link}" target="_blank" rel="noopener">snow.cz</a> · <a href="${d.ssc}" target="_blank" rel="noopener">SSC</a></td></tr>`}).join("");
  const k=D.filter(d=>d.total!=null),o=D.filter(d=>d.open_km>0);
  document.getElementById("kpi").innerHTML=`<div><b>${D.length}</b>areálů</div><div><b>${D.filter(d=>d.open_km>0||d.slopes_open>0).length}</b>už v provozu</div><div><b>${D.reduce((a,d)=>a+(d.open_km||0),0)} km</b>sjezdovek v provozu</div><div><b>${f(Math.min(...D.map(d=>d.mins)))}</b>nejblíž</div><div><b>${r.length}</b>zobrazeno</div>`;
