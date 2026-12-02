@@ -1,0 +1,515 @@
+[
+  {
+    "no": "1",
+    "name": "SkiWelt Wilder Kaiser-Brixental",
+    "ids": [
+      "33-skiwelt-wilder-kaiser-brixental"
+    ],
+    "link": "https://snow.cz/stredisko/33-skiwelt-wilder-kaiser-brixental",
+    "blue": 116,
+    "red": 121,
+    "black": 38,
+    "total": 275,
+    "lifts": 81,
+    "dist": 511,
+    "mins": 318,
+    "n_pages": 1,
+    "site": "https://www.skiwelt.at"
+  },
+  {
+    "no": "2",
+    "name": "Ski Juwel Alpbachtal Wildschönau",
+    "ids": [
+      "174-alpbachtal-wildschonau-ski-juwel"
+    ],
+    "link": "https://snow.cz/stredisko/174-alpbachtal-wildschonau-ski-juwel",
+    "blue": 26,
+    "red": 53,
+    "black": 14,
+    "total": 93,
+    "lifts": 40,
+    "dist": 535,
+    "mins": 338,
+    "n_pages": 1,
+    "site": "https://www.skijuwel.com"
+  },
+  {
+    "no": "3",
+    "name": "Zillertal Arena",
+    "ids": [
+      "44-zillertal-arena"
+    ],
+    "link": "https://snow.cz/stredisko/44-zillertal-arena",
+    "blue": 50,
+    "red": 88,
+    "black": 12,
+    "total": 150,
+    "lifts": 52,
+    "dist": 555,
+    "mins": 353,
+    "n_pages": 1,
+    "site": "https://www.zillertalarena.com"
+  },
+  {
+    "no": "4",
+    "name": "KitzSki",
+    "ids": [
+      "17-kitzbuhel"
+    ],
+    "link": "https://snow.cz/stredisko/17-kitzbuhel",
+    "blue": 102,
+    "red": 66,
+    "black": 21,
+    "total": 188,
+    "lifts": 58,
+    "dist": 450,
+    "mins": 338,
+    "n_pages": 1,
+    "site": "https://www.kitzski.at"
+  },
+  {
+    "no": "5",
+    "name": "3 Länder Freizeit-Arena",
+    "ids": [
+      "36-st-johann-in-tirol"
+    ],
+    "link": "https://snow.cz/stredisko/36-st-johann-in-tirol",
+    "blue": 16,
+    "red": 24,
+    "black": 3,
+    "total": 43,
+    "lifts": 16,
+    "dist": 440,
+    "mins": 326,
+    "n_pages": 1,
+    "site": "https://www.3laenderfreizeitarena.com"
+  },
+  {
+    "no": "6a",
+    "name": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
+    "ids": [
+      "1389-saalbach-hinterglemm-leogang-fieberbrunn"
+    ],
+    "link": "https://snow.cz/stredisko/1389-saalbach-hinterglemm-leogang-fieberbrunn",
+    "blue": 140,
+    "red": 111,
+    "black": 19,
+    "total": 270,
+    "lifts": 70,
+    "dist": 463,
+    "mins": 347,
+    "n_pages": 1,
+    "site": "https://www.saalbach.com"
+  },
+  {
+    "no": "6b",
+    "name": "Zell am See – Schmittenhöhe",
+    "ids": [
+      "313-zell-am-see-schmittenhohe"
+    ],
+    "link": "https://snow.cz/stredisko/313-zell-am-see-schmittenhohe",
+    "blue": 30,
+    "red": 28,
+    "black": 19,
+    "total": 77,
+    "lifts": 25,
+    "dist": 453,
+    "mins": 335,
+    "n_pages": 1,
+    "site": "https://www.schmitten.at"
+  },
+  {
+    "no": "6c",
+    "name": "Kaprun – Kitzsteinhorn & Maiskogel",
+    "ids": [
+      "18-kaprun-kitzsteinhorn",
+      "1192-kaprun-maiskogel"
+    ],
+    "link": "https://snow.cz/stredisko/18-kaprun-kitzsteinhorn",
+    "blue": 43,
+    "red": 28,
+    "black": 10,
+    "total": 81,
+    "lifts": 23,
+    "dist": 476,
+    "mins": 342,
+    "n_pages": 2,
+    "site": "https://www.kitzsteinhorn.at"
+  },
+  {
+    "no": "7",
+    "name": "Wildkogel-Arena",
+    "ids": [
+      "263-wildkogel"
+    ],
+    "link": "https://snow.cz/stredisko/263-wildkogel",
+    "blue": 34,
+    "red": 30,
+    "black": 11,
+    "total": 75,
+    "lifts": 25,
+    "dist": 514,
+    "mins": 374,
+    "n_pages": 1,
+    "site": "https://www.wildkogel-arena.at"
+  },
+  {
+    "no": "8",
+    "name": "Naglköpfl, Piesendorf",
+    "ids": [
+      "1263-piesendorf-nagelkopfel"
+    ],
+    "link": "https://snow.cz/stredisko/1263-piesendorf-nagelkopfel",
+    "blue": 0,
+    "red": 2,
+    "black": 0,
+    "total": 2,
+    "lifts": 1,
+    "dist": 478,
+    "mins": 341,
+    "n_pages": 1,
+    "site": "https://www.erlebnisberg.at"
+  },
+  {
+    "no": "9",
+    "name": "Weissee Gletscherwelt / Uttendorf",
+    "ids": [
+      "1188-weisssee"
+    ],
+    "link": "https://snow.cz/stredisko/1188-weisssee",
+    "blue": 6,
+    "red": 15,
+    "black": 2,
+    "total": 23,
+    "lifts": 7,
+    "dist": 490,
+    "mins": 351,
+    "n_pages": 1,
+    "site": "https://www.weissee.at"
+  },
+  {
+    "no": "10",
+    "name": "Rauris",
+    "ids": [
+      "987-rauris"
+    ],
+    "link": "https://snow.cz/stredisko/987-rauris",
+    "blue": 15,
+    "red": 12,
+    "black": 5,
+    "total": 32,
+    "lifts": 8,
+    "dist": 465,
+    "mins": 332,
+    "n_pages": 1,
+    "site": "https://www.hochalmbahnen.at"
+  },
+  {
+    "no": "11a",
+    "name": "Mölltaler Gletscherbahnen",
+    "ids": [
+      "22-molltaler-gletscher"
+    ],
+    "link": "https://snow.cz/stredisko/22-molltaler-gletscher",
+    "blue": 6,
+    "red": 20,
+    "black": 9,
+    "total": 36,
+    "lifts": 8,
+    "dist": 551,
+    "mins": 387,
+    "n_pages": 1,
+    "site": "https://www.moelltaler-gletscher.at"
+  },
+  {
+    "no": "11b",
+    "name": "Ankogel-Mallnitz",
+    "ids": [
+      "299-ankogel"
+    ],
+    "link": "https://snow.cz/stredisko/299-ankogel",
+    "blue": 2,
+    "red": 9,
+    "black": 2,
+    "total": 13,
+    "lifts": 6,
+    "dist": 554,
+    "mins": 390,
+    "n_pages": 1,
+    "site": "https://www.ankogel-mallnitz.at"
+  },
+  {
+    "no": "12",
+    "name": "Lungau",
+    "ids": [
+      "246-lungau"
+    ],
+    "link": "https://snow.cz/stredisko/246-lungau",
+    "blue": 110,
+    "red": 110,
+    "black": 30,
+    "total": 250,
+    "lifts": 57,
+    "dist": 485,
+    "mins": 335,
+    "n_pages": 1,
+    "site": "https://www.lungo.at"
+  },
+  {
+    "no": "13",
+    "name": "Obertauern",
+    "ids": [
+      "176-obertauern"
+    ],
+    "link": "https://snow.cz/stredisko/176-obertauern",
+    "blue": 61,
+    "red": 35,
+    "black": 4,
+    "total": 100,
+    "lifts": 30,
+    "dist": 468,
+    "mins": 327,
+    "n_pages": 1,
+    "site": "https://www.ski-obertauern.at"
+  },
+  {
+    "no": "14a",
+    "name": "Snow Space Salzburg, Zauchensee & Shuttleberg / Ski amadé",
+    "ids": [
+      "1259-flachau-wagrain-alpendorf-snow-space-salzburg",
+      "1261-zauchensee-flachauwinkl",
+      "1181-flachauwinkl-kleinarl"
+    ],
+    "link": "https://snow.cz/stredisko/1259-flachau-wagrain-alpendorf-snow-space-salzburg",
+    "blue": 76,
+    "red": 107,
+    "black": 10,
+    "total": 193,
+    "lifts": 73,
+    "dist": 456,
+    "mins": 332,
+    "n_pages": 3,
+    "site": "https://www.salzburgersportwelt.com"
+  },
+  {
+    "no": "14b",
+    "name": "Gastein / Ski amadé",
+    "ids": [
+      "8-gastein"
+    ],
+    "link": "https://snow.cz/stredisko/8-gastein",
+    "blue": 63,
+    "red": 115,
+    "black": 7,
+    "total": 186,
+    "lifts": 41,
+    "dist": 466,
+    "mins": 333,
+    "n_pages": 1,
+    "site": "https://www.gastein.com"
+  },
+  {
+    "no": "14c",
+    "name": "Grossarltal / Ski amadé",
+    "ids": [
+      "193-grossarl-dorfgastein"
+    ],
+    "link": "https://snow.cz/stredisko/193-grossarl-dorfgastein",
+    "blue": 25,
+    "red": 43,
+    "black": 1,
+    "total": 70,
+    "lifts": 23,
+    "dist": 452,
+    "mins": 321,
+    "n_pages": 1,
+    "site": "https://www.grossarltal.info"
+  },
+  {
+    "no": "14d",
+    "name": "Hochkönig / Ski amadé",
+    "ids": [
+      "13-hochkonig"
+    ],
+    "link": "https://snow.cz/stredisko/13-hochkonig",
+    "blue": 52,
+    "red": 41,
+    "black": 28,
+    "total": 120,
+    "lifts": 31,
+    "dist": 439,
+    "mins": 307,
+    "n_pages": 1,
+    "site": "https://www.hochkoenig.at"
+  },
+  {
+    "no": "14e",
+    "name": "Schladming-Dachstein / Ski amadé",
+    "ids": [
+      "30-schladming-dachstein"
+    ],
+    "link": "https://snow.cz/stredisko/30-schladming-dachstein",
+    "blue": 75,
+    "red": 109,
+    "black": 18,
+    "total": 202,
+    "lifts": 92,
+    "dist": 399,
+    "mins": 301,
+    "n_pages": 1,
+    "site": "https://www.schladming-dachstein.at"
+  },
+  {
+    "no": "15",
+    "name": "Werfenweng",
+    "ids": [
+      "1125-werfenweng"
+    ],
+    "link": "https://snow.cz/stredisko/1125-werfenweng",
+    "blue": 11,
+    "red": 15,
+    "black": 1,
+    "total": 27,
+    "lifts": 9,
+    "dist": 430,
+    "mins": 303,
+    "n_pages": 1,
+    "site": "https://www.bergbahnen-werfenweng.com"
+  },
+  {
+    "no": "16",
+    "name": "Dachstein Salzkammergut (Dachstein West, Krippenstein, Feuerkogel, Kasberg)",
+    "ids": [
+      "6-dachstein-west"
+    ],
+    "link": "https://snow.cz/stredisko/6-dachstein-west",
+    "blue": 34,
+    "red": 54,
+    "black": 5,
+    "total": 93,
+    "lifts": 52,
+    "dist": 370,
+    "mins": 282,
+    "n_pages": 1,
+    "site": "https://www.dachstein-salzkammergut.com/en"
+  },
+  {
+    "no": "17",
+    "name": "Abtenau",
+    "ids": [
+      "1108-abtenau-karkogel"
+    ],
+    "link": "https://snow.cz/stredisko/1108-abtenau-karkogel",
+    "blue": 4,
+    "red": 2,
+    "black": 3,
+    "total": 9,
+    "lifts": 5,
+    "dist": 425,
+    "mins": 297,
+    "n_pages": 1,
+    "site": "https://www.karkogel.com"
+  },
+  {
+    "no": "18",
+    "name": "Postalm Winterpark",
+    "ids": [
+      "1187-postalm"
+    ],
+    "link": "https://snow.cz/stredisko/1187-postalm",
+    "blue": 5,
+    "red": 6,
+    "black": 1,
+    "total": 12,
+    "lifts": 4,
+    "dist": 370,
+    "mins": 294,
+    "n_pages": 1,
+    "site": "https://www.postalm.ski"
+  },
+  {
+    "no": "19",
+    "name": "Zinkenlifte Hallein / Bad Dürrnberg",
+    "ids": [],
+    "link": "https://snow.cz/hledat/?q=Zinkenlifte%20Hallein",
+    "blue": null,
+    "red": null,
+    "black": null,
+    "total": null,
+    "lifts": null,
+    "dist": 401,
+    "mins": 281,
+    "n_pages": 0,
+    "site": "https://www.duerrnberg.at"
+  },
+  {
+    "no": "20",
+    "name": "Untersbergbahn",
+    "ids": [],
+    "link": "https://snow.cz/hledat/?q=Untersbergbahn",
+    "blue": null,
+    "red": null,
+    "black": null,
+    "total": null,
+    "lifts": null,
+    "dist": 388,
+    "mins": 271,
+    "n_pages": 0,
+    "site": "https://www.untersbergbahn.at"
+  },
+  {
+    "no": "21",
+    "name": "Die Schneebären (Murau-Murtal)",
+    "ids": [
+      "305-kreischberg",
+      "306-lachtal",
+      "1148-frauenalpe",
+      "1149-grebenzen"
+    ],
+    "link": "https://snow.cz/stredisko/305-kreischberg",
+    "blue": 28,
+    "red": 47,
+    "black": 16,
+    "total": 91,
+    "lifts": 33,
+    "dist": 447,
+    "mins": 339,
+    "n_pages": 4,
+    "site": "https://www.schneebaeren-card.com"
+  },
+  {
+    "no": "22",
+    "name": "Hinterstoder-Wurzeralm",
+    "ids": [
+      "1127-hinterstoder",
+      "1128-wurzeralm"
+    ],
+    "link": "https://snow.cz/stredisko/1127-hinterstoder",
+    "blue": 22,
+    "red": 28,
+    "black": 12,
+    "total": 62,
+    "lifts": 17,
+    "dist": 325,
+    "mins": 239,
+    "n_pages": 2,
+    "site": "https://www.hiwu.at"
+  },
+  {
+    "no": "23",
+    "name": "Hochficht",
+    "ids": [
+      "11-hochficht"
+    ],
+    "link": "https://snow.cz/stredisko/11-hochficht",
+    "blue": 9,
+    "red": 10,
+    "black": 1,
+    "total": 20,
+    "lifts": 8,
+    "dist": 216,
+    "mins": 183,
+    "n_pages": 1,
+    "site": "https://skisport.com/hochficht"
+  }
+]
