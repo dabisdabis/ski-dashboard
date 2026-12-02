@@ -2,7 +2,7 @@ name: Update Snow & Resort Status
 
 on:
   schedule:
-    - cron: '30 5,11,17 * * *'
+    - cron: '0 9 * * *' # 10:00 CET (zimní čas v ČR)
   workflow_dispatch:
 
 permissions:
