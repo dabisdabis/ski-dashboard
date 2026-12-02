@@ -13,8 +13,13 @@ td{padding:7px 8px;border-bottom:1px solid #1e293b;vertical-align:middle}tr:hove
 .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .stack,.prog{display:flex;height:9px;border-radius:5px;overflow:hidden;min-width:100px;background:#334155}
 .b{background:#3b82f6}.r{background:#ef4444}.k{background:#111827;border:1px solid #475569}.g{background:#22c55e}
-.pill{display:inline-block;padding:1px 7px;border-radius:10px;font-size:12px;margin-right:3px;color:#fff;min-width:18px;text-align:center}
+.pill{display:inline-block;padding:1px 7px;border-radius:10px;font-size:12px;margin-right:3px;color:#fff;min-width:18px;text-align:center;font-variant-numeric:tabular-nums}
 .pb{background:#3b82f6}.pr{background:#ef4444}.pk{background:#000;border:1px solid #64748b}
+.pbo{background:rgba(59,130,246,.2);color:#93c5fd;border:1px solid #3b82f6}
+.pro{background:rgba(239,68,68,.2);color:#fca5a5;border:1px solid #ef4444}
+.pko{background:#1e293b;color:#e2e8f0;border:1px solid #64748b}
+.crow{display:flex;align-items:center;gap:2px;white-space:nowrap}.crow+.crow{margin-top:4px}
+.clbl{display:inline-block;width:22px;color:#94a3b8;font-size:11px;font-weight:600}
 .small{color:#94a3b8;font-size:11px}
 a{color:#7dd3fc;text-decoration:none}a.n{font-weight:700;color:#fff}a.n:hover{color:#7dd3fc;text-decoration:underline}
 .foot{padding:0 24px 24px;color:#94a3b8;font-size:12px;line-height:1.6}
@@ -25,8 +30,8 @@ a{color:#7dd3fc;text-decoration:none}a.n{font-weight:700;color:#fff}a.n:hover{co
 <option value="mins">Řadit: čas jízdy</option><option value="open_km">Řadit: km v provozu</option><option value="snow">Řadit: výška sněhu</option><option value="total">Řadit: délka sjezdovek</option><option value="no">Řadit: pořadí v SSC</option></select>
 <label><input type="checkbox" id="op"> jen otevřené</label> <label><input type="checkbox" id="mx"> max 5 h jízdy</label></div>
 <div class="kpi" id="kpi"></div>
-<div class="wrap"><table><thead><tr><th>#</th><th>Areál</th><th>Web</th><th class="num">Sjezdovky km</th><th>Podle barev: km (počet)</th><th></th><th>V provozu</th><th class="num">Sníh</th><th class="num">Vleky v provozu</th><th class="num">Vzdál.</th><th class="num">Čas</th><th>Odkazy</th></tr></thead><tbody id="t"></tbody></table></div>
-<div class="foot">Poznámky: <b>počty sjezdovek</b> podle barev jsou ze seznamů tratí na superskicard.com (modrá = easy, červená = medium, černá = difficult; u některých areálů seznam není úplný nebo chybí → „–“). <b>Km podle barev</b> jsou dopočtené ze snow.cz (podíl barev × celkové km). <b>V provozu</b> = otevřené km / celkové km podle snow.cz; označení „SSC“ znamená odhad ze seznamu tratí SSC (jen tratě s uvedenou délkou, takže je spíš podhodnocený); u areálů bez údaje je jen počet otevřených sjezdovek podle SSC. <b>Sníh</b> = výška na horním konci (vyšší z hodnot SSC a snow.cz), 0 = bez údaje/zavřeno. Čas a vzdálenost bez provozu, do centra obce areálu. Seznam v SSC má 30 položek. Regiony 6c, 12, 21, 23 nemají v snow.cz hlášení sněhu a provozu, proto jsou údaje o provozu jen ze SSC. Schneebären = Kreischberg, Lachtal, Frauenalpe, Grebenzen (odhad složení).</div>
+<div class="wrap"><table><thead><tr><th>#</th><th>Areál</th><th>Web</th><th class="num">Sjezdovky km</th><th>Podle barev (km / #)</th><th></th><th>V provozu</th><th class="num">Sníh</th><th class="num">Vleky v provozu</th><th class="num">Vzdál.</th><th class="num">Čas</th><th>Odkazy</th></tr></thead><tbody id="t"></tbody></table></div>
+<div class="foot">Poznámky: <b>počty sjezdovek (#)</b> podle barev jsou ze seznamů tratí na superskicard.com (modrá = easy, červená = medium, černá = difficult; u některých areálů seznam není úplný nebo chybí → „n/a“). <b>Km podle barev (km)</b> jsou dopočtené ze snow.cz (podíl barev × celkové km). <b>V provozu</b> = otevřené km / celkové km podle snow.cz; označení „SSC“ znamená odhad ze seznamu tratí SSC (jen tratě s uvedenou délkou, takže je spíš podhodnocený); u areálů bez údaje je jen počet otevřených sjezdovek podle SSC. <b>Sníh</b> = výška na horním konci (vyšší z hodnot SSC a snow.cz), 0 = bez údaje/zavřeno. Čas a vzdálenost bez provozu, do centra obce areálu. Seznam v SSC má 30 položek. Regiony 6c, 12, 21, 23 nemají v snow.cz hlášení sněhu a provozu, proto jsou údaje o provozu jen ze SSC. Schneebären = Kreischberg, Lachtal, Frauenalpe, Grebenzen (odhad složení).</div>
 <script>
 const D=__DATA__;
 const f=m=>Math.floor(m/60)+" h "+String(m%60).padStart(2,"0");
@@ -41,7 +46,7 @@ function render(){
  <td><a class="n" href="${d.map}" target="_blank" rel="noopener" title="Mapa sjezdovek">${d.map_kind=="interaktivní"?"🗺️":"🖼️"} ${d.name}</a></td>
  <td>${d.site?`<a href="${d.site}" target="_blank" rel="noopener">web ↗</a>`:"–"}</td>
  <td class="num">${n?d.total:"–"}</td>
- <td>${n?`<span class="pill pb">${d.blue}</span><span class="pill pr">${d.red}</span><span class="pill pk">${d.black}</span><br><span class="small">${c?`(${c[0]} / ${c[1]} / ${c[2]})`:"(počty n/a)"}</span>`:"–"}</td>
+ <td>${n?`<div class="crow"><span class="clbl">km</span><span class="pill pb">${d.blue}</span><span class="pill pr">${d.red}</span><span class="pill pk">${d.black}</span></div><div class="crow"><span class="clbl">#</span>${c?`<span class="pill pbo">${c[0]}</span><span class="pill pro">${c[1]}</span><span class="pill pko">${c[2]}</span>`:`<span class="small">n/a</span>`}</div>`:"–"}</td>
  <td>${n?`<div class="stack"><div class="b" style="width:${d.blue/d.total*100}%"></div><div class="r" style="width:${d.red/d.total*100}%"></div><div class="k" style="width:${d.black/d.total*100}%"></div></div>`:""}</td>
  <td>${d.open_km!=null?`<b>${d.open_km}</b> / ${e(d.open_total)} km <b>${pc??""}${pc!=null?" %":""}</b>${d.open_src&&d.open_src!="snow.cz"?` <span class="small">${d.open_src}</span>`:""}<div class="prog"><div class="g" style="width:${pc||0}%"></div></div><span class="small">SSC: ${d.slopes_open} sjezdovek</span>`:`<span class="small">km n/a · SSC: ${d.slopes_open} sjezdovek</span>`}</td>
  <td class="num">${d.snow?d.snow+" cm":"–"}</td>
