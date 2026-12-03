@@ -1,5 +1,7 @@
+import glob
 import json
 import os
+import random
 import re
 import time
 import urllib.request
@@ -246,15 +248,26 @@ def main() -> None:
         d["ssc"] = f"https://www.superskicard.com/en/{slug}.html"
         out.append(d)
 
+    img_files = sorted(
+        os.path.basename(p)
+        for p in glob.glob(os.path.join(ROOT, "images", "*.*"))
+        if p.lower().endswith((".jpg", ".jpeg", ".png", ".webp"))
+    )
+    bg_rel = f"images/{random.choice(img_files)}" if img_files else ""
+
     now_prg = datetime.now(ZoneInfo("Europe/Prague")).strftime("%-d. %-m. %Y %H:%M")
     with open(os.path.join(ROOT, "data", "resorts.json"), "w", encoding="utf-8") as f:
-        json.dump({"updated": now_prg, "resorts": out}, f, ensure_ascii=False, indent=2)
+        json.dump({"updated": now_prg, "bg": bg_rel, "resorts": out}, f, ensure_ascii=False, indent=2)
 
     tpl = open(os.path.join(ROOT, "scripts", "template.html"), encoding="utf-8").read()
-    rendered = tpl.replace("__DATA__", json.dumps(out, ensure_ascii=False)).replace("__DATE__", now_prg)
+    rendered = (
+        tpl.replace("__DATA__", json.dumps(out, ensure_ascii=False))
+        .replace("__DATE__", now_prg)
+        .replace("__BG__", bg_rel)
+    )
     with open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8") as f:
         f.write(rendered)
-    print(f"Updated index.html at {now_prg} ({len(out)} resorts)", flush=True)
+    print(f"Updated index.html at {now_prg} ({len(out)} resorts, bg={bg_rel})", flush=True)
 
 
 if __name__ == "__main__":

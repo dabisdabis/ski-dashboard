@@ -1038,5 +1038,6 @@
       "weather": "https://snow.cz/predpoved-pocasi/detail/121-hochficht",
       "webcam": "https://snow.cz/webkamera/11-hochficht"
     }
-  ]
+  ],
+  "bg": "images/bg-4.jpg"
 }
